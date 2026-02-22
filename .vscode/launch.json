@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run C++ file",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${fileDirname}/build/Debug/outDebug",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": true,
+      "preLaunchTask": "build",
+      "MIMode": "lldb",
+      "logging": {
+        "engineLogging": false
+      }
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/deepakkhanal/Cpp",
+      "program": "/Users/deepakkhanal/Cpp/build/Debug/outDebug"
+    }
+  ]
+}
